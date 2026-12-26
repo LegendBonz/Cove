@@ -7,9 +7,9 @@
 <p align="center">A free, customisable taskbar and window switcher for macOS.</p>
 
 <p align="center">
-  <a href="https://github.com/LegendBonz/Cove/releases/download/v1.23/Cove-1.23.dmg"><strong>Download Cove 1.23</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/LegendBonz/Cove/releases/download/v1.23/SHA256SUMS.txt">SHA-256 checksum</a> &nbsp;·&nbsp;
-  <a href="https://github.com/LegendBonz/Cove/releases/tag/v1.23">Release notes</a>
+  <a href="https://github.com/LegendBonz/Cove/releases/download/v1.24/Cove-1.24.dmg"><strong>Download Cove 1.24</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/LegendBonz/Cove/releases/download/v1.24/SHA256SUMS.txt">SHA-256 checksum</a> &nbsp;·&nbsp;
+  <a href="https://github.com/LegendBonz/Cove/releases/tag/v1.24">Release notes</a>
 </p>
 
 <p align="center">macOS 14+ · Apple silicon and Intel · <a href="#install-and-use">Installation and signing notice</a></p>
@@ -22,7 +22,7 @@
   <a href="#appearance">Appearance</a> · <a href="#layout-and-apps">Layout and apps</a> · <a href="#window-previews">Previews</a> · <a href="#switch-between-windows">Switcher</a> · <a href="#widgets">Widgets</a> · <a href="#behaviour">Behaviour</a> · <a href="#permissions-and-privacy">Privacy</a>
 </p>
 
-Hover over an app to pick out one window, press **⌘Tab** to see your open documents together, or search for a title across apps. Keep a few favourites on the bar and add the widgets you use every day.
+Hover over an app to pick a window or search by title across apps. Press **⌘Tab** for a compact strip or **⌥Tab** for the larger grid. Keep a few favourites on the bar and add the widgets you use every day.
 
 ## Appearance
 
@@ -101,17 +101,19 @@ Hover over an icon to see that app’s windows. The examples use sample document
 
 ## Switch between windows
 
-Hold **⌘ Command** and press **Tab** for a grid of individual windows. Each card pairs the app icon and name with a window title and, when available, a thumbnail. This lets you pick a particular document even when several belong to the same app.
+**⌘ Command + Tab** opens the compact strip. Hold Command and tap Tab to move through individual windows. Release Command to switch.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/40992f7d-d6ab-49bb-a70f-4bf99d227f84" alt="Cove’s window switcher with sample Finder, Safari and Notes windows, including a minimised note" width="100%">
+  <img src="cove-command-tab.png" width="100%" alt="Cove’s compact Command-Tab strip showing four previews, with Reading list selected">
 </p>
 
-Prefer a smaller strip? Hold **⌥ Option** and press **Tab**. In either view, press **Tab** again to move forward or **Shift + Tab** to go back. Release the modifier to switch, or press **Esc** to stay where you are.
+**⌥ Option + Tab** opens the larger grid. Each card shows the app name and window title with a thumbnail when available. The grid fits up to two rows. Release Option to switch.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/701b64cf-05fa-49f5-ac6f-bec6e2e8a12e" width="100%" alt="Compact Option-Tab strip with four open windows and Reading list selected in Safari">
+  <img src="cove-option-tab.png" width="100%" alt="Cove’s Option-Tab grid showing eight sample windows in two rows, including a minimised note">
 </p>
+
+In either view, press **Shift + Tab** to go back or **Esc** to cancel. **←** and **→** move one window at a time. **↑** and **↓** move by row in the grid and by one window in the strip.
 
 ### Find a window by name
 
@@ -121,7 +123,7 @@ Press **/** in either switcher, release Command or Option, then type an app name
   <img src="https://github.com/user-attachments/assets/87c21f17-26a8-4c2c-b312-f9914b3eac91" width="530" alt="Searching for project returns Project outline in Finder and the minimised Project notes window in Notes">
 </p>
 
-Cove’s **⌘Tab** grid starts enabled. To keep Apple’s app switcher, turn off **Behaviour → Window previews with ⌘Tab**. The **⌥Tab** strip has its own switch.
+Both shortcuts start enabled in Cove 1.24. Upgrading keeps your existing shortcut switches. To keep Apple’s app switcher, turn off **Behaviour → Window previews with ⌘Tab**. To disable the larger grid, turn off **Behaviour → Switch windows with ⌥Tab**.
 
 ## Widgets
 
@@ -185,7 +187,7 @@ Connect **Now Playing** to Music or Spotify to see the track and artist, pause p
 ## Behaviour
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/42fa6622-ba87-4bb3-bd29-6c4452cd6565" width="49%" alt="Behaviour settings for startup, keyboard shortcuts, the macOS Dock, Mission Control and per-app full-screen rules">
+  <img src="cove-behaviour.png" width="49%" alt="Behaviour settings for startup, keyboard shortcuts, the macOS Dock, Mission Control and per-app full-screen rules">
   <img src="https://github.com/user-attachments/assets/f3b34e49-b1de-4e81-962e-ca73bb13112a" width="49%" alt="Custom reveal and hide delays, edge sensitivity, Unfold and macOS Slide animations, icon speed and magnification">
 </p>
 
@@ -232,4 +234,4 @@ If previews are missing, open **Window Previews → System access** and choose *
 
 Weather uses [Open-Meteo](https://open-meteo.com/). The offline city list adapts [GeoNames](https://www.geonames.org/) data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The app includes the data credits.
 
-[Back to the top](#cove-for-mac) · [Download Cove 1.23](https://github.com/LegendBonz/Cove/releases/download/v1.23/Cove-1.23.dmg) · [Release notes](https://github.com/LegendBonz/Cove/releases/tag/v1.23)
+[Back to the top](#cove-for-mac) · [Download Cove 1.24](https://github.com/LegendBonz/Cove/releases/download/v1.24/Cove-1.24.dmg) · [Release notes](https://github.com/LegendBonz/Cove/releases/tag/v1.24)

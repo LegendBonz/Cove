@@ -4,7 +4,7 @@
 
 <h1 align="center">Cove for Mac</h1>
 
-<p align="center">A customisable taskbar and window switcher for macOS.</p>
+<p align="center">A free, customisable taskbar and window switcher for macOS.</p>
 
 <p align="center">
   <a href="https://github.com/LegendBonz/Cove/releases/download/v1.23/Cove-1.23.dmg"><strong>Download Cove 1.23</strong></a> &nbsp;·&nbsp;
@@ -15,6 +15,8 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/0864787f-7e24-4e6a-9371-98eac4916422" alt="Cove’s rounded Carbon taskbar with monochrome app icons, a clock, date and Bin" width="100%">
 </p>
+
+![Cove taskbar on a Mac desktop](cove-dock.png)
 
 Choose a layout, add widgets and set fullscreen behaviour for individual apps.
 

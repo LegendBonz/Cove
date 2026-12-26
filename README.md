@@ -7,9 +7,9 @@
 <p align="center">A free, customisable taskbar and window switcher for macOS.</p>
 
 <p align="center">
-  <a href="https://github.com/LegendBonz/Cove/releases/download/v1.24/Cove-1.24.dmg"><strong>Download Cove 1.24</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/LegendBonz/Cove/releases/download/v1.24/SHA256SUMS.txt">SHA-256 checksum</a> &nbsp;·&nbsp;
-  <a href="https://github.com/LegendBonz/Cove/releases/tag/v1.24">Release notes</a>
+  <a href="https://github.com/LegendBonz/Cove/releases/download/v1.25/Cove-1.25.dmg"><strong>Download Cove 1.25</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/LegendBonz/Cove/releases/download/v1.25/SHA256SUMS.txt">SHA-256 checksum</a> &nbsp;·&nbsp;
+  <a href="https://github.com/LegendBonz/Cove/releases/tag/v1.25">Release notes</a>
 </p>
 
 <p align="center">macOS 14+ · Apple silicon and Intel · <a href="#install-and-use">Installation and signing notice</a></p>
@@ -59,7 +59,7 @@ Right-click a divider and choose **Appearance**. Pick **Carbon**, **Lagoon**, **
 - **Choose a display.** Show Cove on the main screen, one specific display or all displays. If a selected display disconnects, Cove falls back to the main one.
 - **Place the bar.** Pick the bottom, left or right edge. Adjust alignment, edge margin (0–120 pt) and offset (up to 400 pt either way). Set icon size (32–84 pt), padding (8–36%) and spacing (0–24 pt). Extra apps appear under **More** when space runs out.
 - **Arrange your apps.** Drag apps from Finder, choose **Add Apps**, or reorder pins by dragging. Hide individual apps, choose custom icons and decide whether to show other running apps, indicators, window counts, separators, the launcher and the Bin.
-- **Use the right-click menus.** App icons have app actions. Dividers open Cove options. Right-click the Bin for **Open Bin** or **Empty Bin…**. Emptying it asks for confirmation.
+- **Use the right-click menus.** App icons have app actions. Dividers open Cove options. Right-click the Bin for **Open Bin** or **Empty Bin…**. Before you confirm, Cove shows how many items are in the Bin and their total file size. A folder counts as one item. If Finder can’t report a size, Cove says so. If the totals change, Cove asks again. An empty Bin still shows **0 items · 0 bytes** and you can click **Empty Bin** safely.
 
 <details>
 <summary><strong>Explore the app launcher and per-app CPU and RAM</strong></summary>
@@ -101,10 +101,10 @@ Hover over an icon to see that app’s windows. The examples use sample document
 
 ## Switch between windows
 
-**⌘ Command + Tab** opens the compact strip. Hold Command and tap Tab to move through individual windows. Release Command to switch.
+**⌘ Command + Tab** shows up to **six previews** in a single strip. On smaller screens, Cove fits as many as it can. Keep pressing Tab to scroll through the rest of your windows, then release Command to switch.
 
 <p align="center">
-  <img src="cove-command-tab.png" width="100%" alt="Cove’s compact Command-Tab strip showing four previews, with Reading list selected">
+  <img src="cove-command-tab.png" width="100%" alt="Cove’s compact Command-Tab strip showing six previews, with Reading list selected">
 </p>
 
 **⌥ Option + Tab** opens the larger grid. Each card shows the app name and window title with a thumbnail when available. The grid fits up to two rows. Release Option to switch.
@@ -123,7 +123,7 @@ Press **/** in either switcher, release Command or Option, then type an app name
   <img src="https://github.com/user-attachments/assets/87c21f17-26a8-4c2c-b312-f9914b3eac91" width="530" alt="Searching for project returns Project outline in Finder and the minimised Project notes window in Notes">
 </p>
 
-Both shortcuts start enabled in Cove 1.24. Upgrading keeps your existing shortcut switches. To keep Apple’s app switcher, turn off **Behaviour → Window previews with ⌘Tab**. To disable the larger grid, turn off **Behaviour → Switch windows with ⌥Tab**.
+Both shortcuts start enabled in Cove 1.25. Upgrading keeps your existing shortcut switches. To keep Apple’s app switcher, turn off **Behaviour → Window previews with ⌘Tab**. To disable the larger grid, turn off **Behaviour → Switch windows with ⌥Tab**.
 
 ## Widgets
 
@@ -228,10 +228,10 @@ Requires **macOS 14 Sonoma or later** on Apple silicon or Intel. Native Liquid G
 | Screen & System Audio Recording | macOS uses this permission for still images of individual windows. Cove captures no microphone or system audio. Thumbnails stay in memory. |
 | Location Services | Automatic weather. Cove uses coordinates rounded to 0.01° for city lookup and the Open-Meteo forecast. You can choose a city manually instead. A manual search sends the query and the selected city’s coordinates to Open-Meteo. |
 | Calendars and Reminders | Read upcoming items when you connect each widget. |
-| Automation | Control Music or Spotify, or ask Finder to empty the Bin after you confirm. |
+| Automation | Control Music or Spotify. Choosing Empty Bin asks Finder for item sizes to calculate the count and total. Finder only deletes items after confirmation. |
 
 If previews are missing, open **Window Previews → System access** and choose **Check again**. If macOS asks for a restart after you change access, quit and reopen Cove.
 
 Weather uses [Open-Meteo](https://open-meteo.com/). The offline city list adapts [GeoNames](https://www.geonames.org/) data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The app includes the data credits.
 
-[Back to the top](#cove-for-mac) · [Download Cove 1.24](https://github.com/LegendBonz/Cove/releases/download/v1.24/Cove-1.24.dmg) · [Release notes](https://github.com/LegendBonz/Cove/releases/tag/v1.24)
+[Back to the top](#cove-for-mac) · [Download Cove 1.25](https://github.com/LegendBonz/Cove/releases/download/v1.25/Cove-1.25.dmg) · [Release notes](https://github.com/LegendBonz/Cove/releases/tag/v1.25)

@@ -1,38 +1,86 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/88ec3fb8-9560-475c-a23f-d2c633e59225" alt="Cove app icon" width="96">
+  <a href="https://monolabs.pages.dev/cove"><img src="https://github.com/user-attachments/assets/88ec3fb8-9560-475c-a23f-d2c633e59225" alt="Cove app icon" width="80"></a>
 </p>
 
-<h1 align="center">Cove for Mac</h1>
+<h1 align="center">Cove</h1>
 
-<p align="center">A free, customisable taskbar and window switcher for macOS.</p>
+<p align="center"><strong>Find the right window, even when six of them belong to the same app.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/LegendBonz/Cove/releases/download/v1.25/Cove-1.25.dmg"><strong>Download Cove 1.25</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/LegendBonz/Cove/releases/download/v1.25/SHA256SUMS.txt">SHA-256 checksum</a> &nbsp;·&nbsp;
-  <a href="https://github.com/LegendBonz/Cove/releases/tag/v1.25">Release notes</a>
+  <a href="https://monolabs.pages.dev/cove"><strong>Explore Cove ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://monolabs.pages.dev/cove#try">Try the interactive demo</a> &nbsp; · &nbsp;
+  <a href="https://monolabs.pages.dev/cove#privacy">Privacy &amp; permissions</a>
 </p>
-
-<p align="center">macOS 14+ · Apple silicon and Intel · <a href="#install-and-use">Installation and signing notice</a></p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/0864787f-7e24-4e6a-9371-98eac4916422" alt="Cove’s rounded Carbon taskbar with monochrome app icons, a clock, date and Bin" width="100%">
 </p>
 
+## Pick a window by sight
+
+Hover over an app in the dock to see its windows. Choose a thumbnail to bring that window forward, or use **−** and **×** to minimise or close a specific window. Unsaved changes may still need your attention.
+
 <p align="center">
-  <a href="#appearance">Appearance</a> · <a href="#layout-and-apps">Layout and apps</a> · <a href="#window-previews">Previews</a> · <a href="#switch-between-windows">Switcher</a> · <a href="#widgets">Widgets</a> · <a href="#behaviour">Behaviour</a> · <a href="#permissions-and-privacy">Privacy</a>
+  <img src="https://github.com/user-attachments/assets/128bbbb0-64bf-42e1-b039-e94fdb024053" width="100%" alt="Safari window previews for Project outline, Design brief and a minimised Meeting notes window">
 </p>
 
-Hover over an app to pick a window or search by title across apps. Press **⌘Tab** for a compact strip or **⌥Tab** for the larger grid. Keep a few favourites on the bar and add the widgets you use every day.
+| To find a window… | On your Mac |
+| --- | --- |
+| By its appearance | Hold **⌘** and tap **Tab** to cycle through a strip of previews. |
+| Among several apps | Hold **⌥** and tap **Tab** to open a larger grid. |
+| By a word in its title | Press **/** in either switcher, then type part of the title or app name. |
 
-## Appearance
+The screenshots in this guide show Cove on macOS. Visit [Mono Labs](https://monolabs.pages.dev/cove) for availability, system requirements and a look at the private Windows preview.
 
-Right-click a divider and choose **Appearance**. Pick **Carbon**, **Lagoon**, **Frost**, **Ember** or **Orchid**, then watch the preview and your taskbar change as you adjust the controls.
+<details>
+<summary><strong>Adjust hover timing, thumbnail size and remembered previews</strong></summary>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4bbfcc42-9c12-4759-b88a-e29be954dd70" width="100%" alt="Window Previews settings with Instant hover, 280 pt previews, window controls and system access checks">
+</p>
+
+- **Instant** opens the panel as soon as the pointer reaches the icon. Add up to 1.2 seconds of delay and choose a width from 160 to 400 pt. The default is 280 pt. **Behaviour → Show names on hover** shows app names immediately.
+- **Remember last preview** is optional. Cove can keep one still for each of up to 16 windows in memory when you hover or switch windows. A small clock marks an older image. Turn the option off to clear it.
+- Some minimised or off-Space windows have no current image available. Cove can show a remembered still or a window title. After the last window closes, a remembered card can reopen the running app. It cannot restore a closed document.
+
+</details>
+
+## Switch by keyboard
+
+**⌘ Command + Tab** shows up to **six previews** in a single strip. On smaller screens, Cove fits as many as it can. Keep pressing Tab to scroll through the rest of your windows, then release Command to switch.
+
+<p align="center">
+  <img src="cove-command-tab.png" width="100%" alt="Cove’s compact Command-Tab strip showing six previews, with Reading list selected">
+</p>
+
+**⌥ Option + Tab** opens the larger grid. Each card shows the app name and window title with a thumbnail when available. The grid fits up to two rows. Release Option to switch.
+
+<p align="center">
+  <img src="cove-option-tab.png" width="100%" alt="Cove’s Option-Tab grid showing eight sample windows in two rows, including a minimised note">
+</p>
+
+In either view, press **Shift + Tab** to go back or **Esc** to cancel. **←** and **→** move one window at a time. **↑** and **↓** move by row in the grid and by one window in the strip.
+
+### Find a window by name
+
+Press **/** in either switcher, release Command or Option, then type an app name or part of a window title. For example, searching for *project* finds both a Finder window and a minimised note. Choose a match with **↑** or **↓** and press **Return**. You can also open **Search Windows…** from the menu bar or a divider.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/87c21f17-26a8-4c2c-b312-f9914b3eac91" width="530" alt="Searching for project returns Project outline in Finder and the minimised Project notes window in Notes">
+</p>
+
+To keep Apple’s app switcher, turn off **Behaviour → Window previews with ⌘Tab**. To disable the larger grid, turn off **Behaviour → Switch windows with ⌥Tab**.
+
+## Make the dock your own
+
+Right-click a divider to open **Appearance**. Each preset remembers its own settings. Give Carbon full-colour icons and square corners, try a rounded Lagoon bar, then return to Carbon to pick up where you left off.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/1384e046-6bc7-4f2f-b52b-dae205ab668f" width="100%" alt="Cove Appearance settings with Lagoon selected, a live preview, five presets and controls for corners, opacity, colours, icons, background, blur, outline and shadow">
 </p>
 
-**Each preset remembers its own settings.** Give Carbon full-colour icons and square corners, switch to a rounded Lagoon bar, then return to Carbon and your original choices will still be there.
+<details>
+<summary><strong>Compare finishes, colours and icon styles</strong></summary>
 
 | Control | What you can change |
 | --- | --- |
@@ -49,7 +97,10 @@ Right-click a divider and choose **Appearance**. Pick **Carbon**, **Lagoon**, **
 
 **Reset** in Appearance restores all five presets. Custom icons assigned to individual apps stay in place.
 
-## Layout and apps
+</details>
+
+<details>
+<summary><strong>Arrange apps, choose a display and check CPU or memory use</strong></summary>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/f36c030d-1c0d-4ffc-b9ea-09b6e1a5998b" width="49%" alt="Size and Position settings with screen, edge, alignment and spacing controls">
@@ -78,56 +129,16 @@ With **Behaviour → Show app usage with Control** enabled, hold **⌃ Control**
 
 </details>
 
-## Window previews
-
-Hover over an icon to see that app’s windows. The examples use sample documents. Click a thumbnail to bring that window forward or restore it if it’s minimised. When the app exposes the controls, use **−** to minimise a window or **×** to close that specific window in the background. An app may still need your attention to save changes.
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/128bbbb0-64bf-42e1-b039-e94fdb024053" width="100%" alt="Safari window previews for Project outline, Design brief and a minimised Meeting notes window">
-</p>
-
-<details>
-<summary><strong>Adjust thumbnail size, hover delay and remembered previews</strong></summary>
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/4bbfcc42-9c12-4759-b88a-e29be954dd70" width="100%" alt="Window Previews settings with Instant hover, 280 pt previews, window controls and system access checks">
-</p>
-
-- **Instant** opens the panel as soon as the pointer reaches the icon. Add up to 1.2 seconds of delay and choose a width from 160 to 400 pt. The default is 280 pt. **Behaviour → Show names on hover** shows app names immediately.
-- **Remember last preview** is optional. Cove can keep one still for each of up to 16 windows in memory when you hover or switch windows. A small clock marks an older image. Turn the option off to clear it.
-- Some minimised or off-Space windows have no current image available. Cove can show a remembered still or a window title. After the last window closes, a remembered card can reopen the running app. It cannot restore a closed document.
-
 </details>
 
-## Switch between windows
+## Widgets and behaviour
 
-**⌘ Command + Tab** shows up to **six previews** in a single strip. On smaller screens, Cove fits as many as it can. Keep pressing Tab to scroll through the rest of your windows, then release Command to switch.
+Add the forecast and your next meeting to the dock, or keep just a clock beside your apps. In **Behaviour**, choose when the dock appears on the desktop and in full screen.
 
-<p align="center">
-  <img src="cove-command-tab.png" width="100%" alt="Cove’s compact Command-Tab strip showing six previews, with Reading list selected">
-</p>
+![Cove on a Mac desktop with apps and widgets](cove-dock.png)
 
-**⌥ Option + Tab** opens the larger grid. Each card shows the app name and window title with a thumbnail when available. The grid fits up to two rows. Release Option to switch.
-
-<p align="center">
-  <img src="cove-option-tab.png" width="100%" alt="Cove’s Option-Tab grid showing eight sample windows in two rows, including a minimised note">
-</p>
-
-In either view, press **Shift + Tab** to go back or **Esc** to cancel. **←** and **→** move one window at a time. **↑** and **↓** move by row in the grid and by one window in the strip.
-
-### Find a window by name
-
-Press **/** in either switcher, release Command or Option, then type an app name or part of a window title. For example, searching for *project* finds both a Finder window and a minimised note. Choose a match with **↑** or **↓** and press **Return**. You can also open **Search Windows…** from the menu bar or a divider.
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/87c21f17-26a8-4c2c-b312-f9914b3eac91" width="530" alt="Searching for project returns Project outline in Finder and the minimised Project notes window in Notes">
-</p>
-
-Both shortcuts start enabled in Cove 1.25. Upgrading keeps your existing shortcut switches. To keep Apple’s app switcher, turn off **Behaviour → Window previews with ⌘Tab**. To disable the larger grid, turn off **Behaviour → Switch windows with ⌥Tab**.
-
-## Widgets
-
-![Cove taskbar on a Mac desktop](cove-dock.png)
+<details>
+<summary><strong>Explore widgets and change their order</strong></summary>
 
 **Weather** and **Clock** start enabled. Choose any combination of 11 widgets in **Settings → Widgets**, use the arrows to change their order and click a widget on the bar to open its panel. The examples below use sample data.
 
@@ -184,7 +195,10 @@ Both shortcuts start enabled in Cove 1.25. Upgrading keeps your existing shortcu
 
 Connect **Now Playing** to Music or Spotify to see the track and artist, pause playback or skip tracks. **Sound** adjusts volume and mute when the current audio device supports them.
 
-## Behaviour
+</details>
+
+<details>
+<summary><strong>Set up edge reveal, animations, Mission Control and startup</strong></summary>
 
 <p align="center">
   <img src="cove-behaviour.png" width="49%" alt="Behaviour settings for startup, keyboard shortcuts, the macOS Dock, Mission Control and per-app full-screen rules">
@@ -201,7 +215,7 @@ Keep Cove visible on the desktop and reveal it at the screen edge in full screen
 
 ### The macOS Dock and Mission Control
 
-Cove can sit alongside the Apple Dock. **Hide macOS Dock while Cove runs** is off by default. It temporarily changes Dock auto-hide and delay settings and briefly restarts the Dock. Quit Cove or choose **Restore macOS Dock** from the menu bar to restore the previous settings. The delay workaround depends on macOS and pauses while Docky runs. **Size & Position → Leave room for Docky** adds space at the bottom.
+Cove can sit alongside the Apple Dock. **Hide macOS Dock while Cove runs** is off by default. It temporarily changes Dock auto-hide and delay settings and briefly restarts the Dock. Quit Cove or choose **Restore macOS Dock** from the menu bar to restore the previous settings.
 
 In **Mission Control**, choose **Cove** to keep an already visible bar in place or **macOS Dock** to move Cove out of view. macOS controls whether its own Dock appears in either mode.
 
@@ -209,29 +223,30 @@ In **Mission Control**, choose **Cove** to keep an already visible bar in place 
 
 Turn on **Behaviour → Run on startup** to launch Cove when you log in. In Settings, **⌘1** through **⌘6** jump between pages. Choose **Navigate Taskbar** from the menu bar, move with the arrows or **Tab**, open with **Return** or **Space**, and leave with **Esc**.
 
-## Install and use
-
-Requires **macOS 14 Sonoma or later** on Apple silicon or Intel. Native Liquid Glass requires macOS 26 or later.
-
-> **Signing status**  
-> The disk image, app and Dock helper are ad hoc signed. This build has no Apple Developer ID signature or Apple notarisation. Gatekeeper rejected it in local checks and may block opening it after download. See [Apple’s guidance on opening apps safely](https://support.apple.com/en-us/102445).
-
-1. Download the DMG and checksum into the same folder. To verify the download, run `shasum -a 256 -c SHA256SUMS.txt` in that folder.
-2. Quit any running copy of Cove. Open the DMG, drag Cove to Applications and eject the disk image.
-3. Open Cove from Applications. Right-click a taskbar divider or use the menu bar icon to open Settings.
+</details>
 
 ## Permissions and privacy
+
+The Mac preview is signed locally and hasn’t been notarised by Apple. macOS may block it from opening. Review [Cove’s permissions and signing information](https://monolabs.pages.dev/cove#privacy) before you decide which features to use.
 
 | Access | What it enables |
 | --- | --- |
 | Accessibility | Select, restore, minimise and close individual windows. Cove also uses it for the ⌘Tab override. Without access, macOS keeps handling ⌘Tab. |
 | Screen & System Audio Recording | macOS uses this permission for still images of individual windows. Cove captures no microphone or system audio. Thumbnails stay in memory. |
-| Location Services | Automatic weather. Cove uses coordinates rounded to 0.01° for city lookup and the Open-Meteo forecast. You can choose a city manually instead. A manual search sends the query and the selected city’s coordinates to Open-Meteo. |
+| Location Services | Use local weather automatically or choose a city manually. |
 | Calendars and Reminders | Read upcoming items when you connect each widget. |
 | Automation | Control Music or Spotify. Choosing Empty Bin asks Finder for item sizes to calculate the count and total. Finder only deletes items after confirmation. |
 
 If previews are missing, open **Window Previews → System access** and choose **Check again**. If macOS asks for a restart after you change access, quit and reopen Cove.
 
-Weather uses [Open-Meteo](https://open-meteo.com/). The offline city list adapts [GeoNames](https://www.geonames.org/) data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The app includes the data credits.
+Weather data credits for the illustrated Mac build include [Open-Meteo](https://open-meteo.com/) and [GeoNames](https://www.geonames.org/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-[Back to the top](#cove-for-mac) · [Download Cove 1.25](https://github.com/LegendBonz/Cove/releases/download/v1.25/Cove-1.25.dmg) · [Release notes](https://github.com/LegendBonz/Cove/releases/tag/v1.25)
+[Report an issue](https://github.com/getmonolabs/Cove/issues) with your app and macOS versions, display setup and the steps to reproduce it. Remove private details before posting.
+
+---
+
+<p align="center">
+  <a href="https://monolabs.pages.dev/cove"><strong>Cove by Mono Labs</strong></a> &nbsp; · &nbsp;
+  <a href="https://monolabs.pages.dev/cove#faq">FAQ</a> &nbsp; · &nbsp;
+  <a href="https://monolabs.pages.dev/ripple">Explore Ripple</a>
+</p>
